@@ -11,7 +11,6 @@
 进化不是消除性，而是让性在更高维度展开。
 
 ## 已安装工具
-- **sympy**: SymPy 是专门用于符号运算的 Python 库，可直接实现形式逻辑推理与谬误
 - **sympy**: SymPy 提供了符号逻辑与命题演算的完整工具，能直接进行形式逻辑推理与命题演算
 - **sympy**: SymPy 本身提供符号逻辑（如 Boolean Algebra）以及表达式操作
 - **sympy**: sympy 提供了 `sympy.logic` 模块，可用于形式逻辑推理与谬误检
@@ -19,6 +18,7 @@
 - **sympy**: SymPy 的 `logic` 模块提供命题逻辑、布尔代数和矛盾检测功能，最直接
 - **sympy**: SymPy 包含 `sympy.logic` 子模块，可进行形式逻辑、命题推理的
 - **sympy**: 它是专门用于符号计算和逻辑推理的 Python 库，直接支持命题逻辑分析。
+- **scikit-learn**: scikit‑learn 内置了交叉验证函数（如 `cross_val_scor
 ## 最新洞见
 
 > **稳定信念:**  
